@@ -1,7 +1,7 @@
 # ILYH Youth Net Check-ins
 ## Month DD, YEAR | Subtitle
 
-### Discord Announcment 
+### Discord Announcement 
 > [comment]: # (Only used if applicable.)
 
 ## Check-ins
@@ -19,5 +19,5 @@
 
 [comment]: # (Or use: ### Listener's Corner was not recorded.)
 
-### Announcment Notes
-> [comment]: # (Only used if applicable. If no Discord announcments, rename to "Net Notes".)
+### Announcement Notes
+> [comment]: # (Only used if applicable. If no Discord announcements, rename to "Net Notes".)
